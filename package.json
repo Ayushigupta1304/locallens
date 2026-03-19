@@ -1,0 +1,11 @@
+{
+  "name": "crowdsourcse-review",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix locallens run dev",
+    "build": "npm --prefix locallens run build",
+    "lint": "npm --prefix locallens run lint",
+    "start": "npm --prefix locallens run start"
+  }
+}
+
